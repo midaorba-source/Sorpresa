@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Sorpresa 💖</title>
+
+<style>
+body {
+    background-color: #fce4ec;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+    margin: 0;
+}
+
+.heart {
+    font-size: 100px;
+    cursor: pointer;
+    animation: latido 1.2s infinite;
+}
+
+@keyframes latido {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+.card {
+    display: none;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    margin-top: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.card img {
+    width: 200px;
+    border-radius: 10px;
+}
+
+.song-button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #e91e63;
+    color: white;
+    border-radius: 25px;
+    text-decoration: none;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="heart" onclick="mostrar()">❤️</div>
+
+<div class="card" id="card">
+    <img src="https://via.placeholder.com/200" alt="foto">
+    <p>Para ti 💕</p>
+
+    <!-- 🔥 CAMBIA ESTE ENLACE -->
+    <a href="https://www.youtube.com/watch?v=XXXXX" target="_blank" class="song-button">
+        Escuchar canción 🎵
+    </a>
+</div>
+
+<script>
+function mostrar() {
+    document.getElementById("card").style.display = "block";
+}
+</script>
+
+</body>
+</html>
